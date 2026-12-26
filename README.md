@@ -136,4 +136,7 @@ Dit sal 'n nuwe `public/sitemap.xml` skep gebaseer op die inhoud in `content/`.
 
 ## Lisensie
 
-Alle inhoud is © kunsmatigeintelligensie.co.za. Alle regte voorbehou.
+© 2026 Jack Martin (kunsmatigeintelligensie.co.za).
+
+- **Kode:** [MIT-lisensie](LICENSE)
+- **Inhoud** (alles in `content/`): [Creative Commons Erkenning 4.0 Internasionaal (CC BY 4.0)](content/LICENSE). Jy mag dit deel en aanpas, ook kommersieel, mits jy erkenning gee.

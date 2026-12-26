@@ -140,7 +140,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-surface-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-surface-500">
-            © {new Date().getFullYear()} kunsmatigeintelligensie.co.za. Alle regte voorbehou.
+            © {new Date().getFullYear()} kunsmatigeintelligensie.co.za. Inhoud onder CC BY 4.0.
           </p>
           <p className="text-sm text-surface-500 flex items-center gap-1.5">
             Gemaak met
